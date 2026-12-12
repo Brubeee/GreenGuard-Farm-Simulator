@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "lucide": "^0.468.0",
+    "three": "^0.180.0"
+  },
+  "type": "module",
+  "private": true,
+  "name": "greenguard-simulator",
+  "scripts": {
+    "test": "node qa/contract.mjs && node qa/cad-test.mjs && node qa/field-test.mjs"
+  }
+}

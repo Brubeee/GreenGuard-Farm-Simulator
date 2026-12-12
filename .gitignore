@@ -1,0 +1,17 @@
+node_modules/
+__pycache__/
+*.pyc
+*.onnx
+*.onnx.data
+*.pt
+*.pth
+*.zip
+*.env
+.env*
+*.key
+*.pem
+*.log
+.codex-work/
+qa/cad-source/
+web/models/*
+!web/models/metadata.json

@@ -1,0 +1,1085 @@
+[
+  {
+    "name": "01_Chassis_Front_Tub",
+    "source": "01_Chassis_Front_Tub.stl",
+    "sha256": "088242fb8f725421f6cf9444765c67d84283322926e645a9dd498469728a90ee",
+    "bounds_mm": [
+      [
+        -83.0,
+        82.0,
+        -148.0
+      ],
+      [
+        83.0,
+        144.0,
+        65.0
+      ]
+    ],
+    "triangles": 28100,
+    "original_triangles": 76732
+  },
+  {
+    "name": "02_Chassis_Front_Under_Rail_Frame",
+    "source": "02_Chassis_Front_Under_Rail_Frame.stl",
+    "sha256": "15cb11a84ba5d50753d9b64a0be11108330d785cf911a64eb539d4ad5661e571",
+    "bounds_mm": [
+      [
+        -42.98,
+        48.81,
+        -140.0
+      ],
+      [
+        42.98,
+        82.0,
+        65.0
+      ]
+    ],
+    "triangles": 2842,
+    "original_triangles": 2842
+  },
+  {
+    "name": "03_front_pivot_hanger_A",
+    "source": "03_front pivot hanger A done.stl",
+    "sha256": "1097afbd19b7fb97006677e7fdcf2754981d8ac130cf0663cf1f18d041df7b1a",
+    "bounds_mm": [
+      [
+        -19.0,
+        37.0,
+        -87.0
+      ],
+      [
+        19.0,
+        82.0,
+        -56.01
+      ]
+    ],
+    "triangles": 688,
+    "original_triangles": 688
+  },
+  {
+    "name": "04_Chassis_Front_Pivot_Hanger_B_outer",
+    "source": "04_Chassis_Front_Pivot_Hanger_B_outer.stl",
+    "sha256": "2174a43eb04f88e6db4a608212d966b7a977fadd8b27291044df206a23c21006",
+    "bounds_mm": [
+      [
+        -19.0,
+        37.0,
+        -142.99
+      ],
+      [
+        19.0,
+        82.0,
+        -112.0
+      ]
+    ],
+    "triangles": 756,
+    "original_triangles": 756
+  },
+  {
+    "name": "05_Chassis_Rear_Tub",
+    "source": "05_Chassis_Rear_Tub.stl",
+    "sha256": "113d539fad0a7ed9837df079d8dd055abe291d1d643bf17e54080c2586792462",
+    "bounds_mm": [
+      [
+        -80.0,
+        82.0,
+        65.0
+      ],
+      [
+        80.0,
+        143.0,
+        145.0
+      ]
+    ],
+    "triangles": 13356,
+    "original_triangles": 39206
+  },
+  {
+    "name": "06_Chassis_Rear_Under_U_Rail",
+    "source": "06_Chassis_Rear_Under_U_Rail.stl",
+    "sha256": "cbd396802d420d80e6f1f502ce0086cc76b087a33b923f9c1a4f1e7858103c4a",
+    "bounds_mm": [
+      [
+        -42.98,
+        72.02,
+        65.0
+      ],
+      [
+        42.98,
+        82.0,
+        140.0
+      ]
+    ],
+    "triangles": 1232,
+    "original_triangles": 1232
+  },
+  {
+    "name": "07_Chassis_Rear_Motor_Pod_A",
+    "source": "07_Chassis_Rear_Motor_Pod_A.stl",
+    "sha256": "e244d009ecb427a8598d5d97626e906d837d51f3750d9b0f798771ef724ea64d",
+    "bounds_mm": [
+      [
+        -120.0,
+        37.0,
+        70.0
+      ],
+      [
+        -70.0,
+        81.98,
+        130.0
+      ]
+    ],
+    "triangles": 1848,
+    "original_triangles": 1848
+  },
+  {
+    "name": "08_Chassis_Rear_Motor_Pod_B",
+    "source": "08_Chassis_Rear_Motor_Pod_B.stl",
+    "sha256": "c787c10c4ab7d8502caf4d51a04051645b8f744f619415d958d17b89bb75975c",
+    "bounds_mm": [
+      [
+        70.0,
+        37.02,
+        70.0
+      ],
+      [
+        120.0,
+        82.0,
+        130.0
+      ]
+    ],
+    "triangles": 1848,
+    "original_triangles": 1848
+  },
+  {
+    "name": "09_Front_Rocker",
+    "source": "09_Front_Rocker.stl",
+    "sha256": "cc11b6454eb7e8ade409f064c896da2e4e3f7ed9e0fda254db14ef547e855512",
+    "bounds_mm": [
+      [
+        -120.0,
+        35.0,
+        -130.0
+      ],
+      [
+        120.0,
+        66.0,
+        -70.0
+      ]
+    ],
+    "triangles": 2654,
+    "original_triangles": 2654
+  },
+  {
+    "name": "10_Cover_Front",
+    "source": "10_Cover_Front.stl",
+    "sha256": "7a70dd6f25e0282396fd2d1a05ee0432a8503ba39be2580bbabb9498b762757a",
+    "bounds_mm": [
+      [
+        -80.0,
+        143.0,
+        -145.0
+      ],
+      [
+        80.0,
+        151.0,
+        0.0
+      ]
+    ],
+    "triangles": 1236,
+    "original_triangles": 1236
+  },
+  {
+    "name": "11_Cover_Rear",
+    "source": "11_Cover_Rear done.stl",
+    "sha256": "680182c5d253ec4ec7d17da4cdcd72b8fd96ccd2be5364d5fd86a64642edd5cb",
+    "bounds_mm": [
+      [
+        -80.0,
+        143.0,
+        0.0
+      ],
+      [
+        80.0,
+        151.0,
+        145.0
+      ]
+    ],
+    "triangles": 2536,
+    "original_triangles": 2536
+  },
+  {
+    "name": "12_Mast_Lower",
+    "source": "12_Mast_Lower.stl",
+    "sha256": "4e06fe33a1209c497da67b38e60e8652f5b0c94dc6f6b6264c4fd429ff294676",
+    "bounds_mm": [
+      [
+        -8.0,
+        94.0,
+        27.0
+      ],
+      [
+        7.0,
+        294.0,
+        42.995
+      ]
+    ],
+    "triangles": 1146,
+    "original_triangles": 1146
+  },
+  {
+    "name": "13_Mast_Upper_And_Phone_Carrier",
+    "source": "13_Mast_Upper_And_Phone_Carrier.stl",
+    "sha256": "975dae45b90f2ec09ba9b54d8be96b8e847a69e8a32879ff091372b0e93c5b53",
+    "bounds_mm": [
+      [
+        -5.2,
+        212.0,
+        21.0
+      ],
+      [
+        4.2,
+        422.0,
+        49.0
+      ]
+    ],
+    "triangles": 2424,
+    "original_triangles": 2424
+  },
+  {
+    "name": "14_Phone_Fixed_Jaw",
+    "source": "14_Phone_Fixed_Jaw.stl",
+    "sha256": "6c154abf2d898319297ed186d8abe2c90e36b2031d3d5f48d958114731a72fd4",
+    "bounds_mm": [
+      [
+        4.2,
+        317.0,
+        21.0
+      ],
+      [
+        21.0,
+        325.0,
+        49.0
+      ]
+    ],
+    "triangles": 414,
+    "original_triangles": 414
+  },
+  {
+    "name": "15_Mast_Clamp_Jaw",
+    "source": "15_Mast_Clamp_Jaw.stl",
+    "sha256": "e27d34ce924edceecc4383c28c0238fe2e787d0a9fda489a61e3c586a3778fc1",
+    "bounds_mm": [
+      [
+        -20.0,
+        100.0,
+        17.0
+      ],
+      [
+        20.0,
+        144.0,
+        34.5
+      ]
+    ],
+    "triangles": 1168,
+    "original_triangles": 1168
+  },
+  {
+    "name": "16_Phone_Adjustable_Jaw",
+    "source": "16_Phone_Adjustable_Jaw.stl",
+    "sha256": "66ed58fab88d4c58a5dc259fa3f044f592498d68422b7cf2415e9ffa50a2121a",
+    "bounds_mm": [
+      [
+        4.2,
+        403.0,
+        21.0
+      ],
+      [
+        20.2,
+        408.0,
+        49.0
+      ]
+    ],
+    "triangles": 524,
+    "original_triangles": 524
+  },
+  {
+    "name": "17_Chassis_Alignment_Key_x2",
+    "source": "17_Chassis_Alignment_Key_x2.stl",
+    "sha256": "7112a205eaf12c533ebd26f05e94f8f2389b3880943d96124665f61e0ca5ad7f",
+    "bounds_mm": [
+      [
+        -72.8,
+        83.6,
+        55.213
+      ],
+      [
+        -63.2,
+        86.4,
+        74.785
+      ]
+    ],
+    "triangles": 20,
+    "original_triangles": 20
+  },
+  {
+    "name": "17_Chassis_Alignment_Key_x2_other",
+    "source": "17_Chassis_Alignment_Key_x2.stl",
+    "sha256": "7112a205eaf12c533ebd26f05e94f8f2389b3880943d96124665f61e0ca5ad7f",
+    "bounds_mm": [
+      [
+        63.2,
+        83.6,
+        55.213
+      ],
+      [
+        72.8,
+        86.4,
+        74.785
+      ]
+    ],
+    "triangles": 20,
+    "original_triangles": 20
+  },
+  {
+    "name": "REF_Battery_61x74x45_RECORDED",
+    "source": "REF_Battery_61x74x45_RECORDED.stl",
+    "sha256": "eec653169b025db3f5568a63aceb3d200fb47f40ed8a685f0f6ea9667680604d",
+    "bounds_mm": [
+      [
+        -37.0,
+        88.0,
+        74.0
+      ],
+      [
+        37.0,
+        133.0,
+        135.0
+      ]
+    ],
+    "triangles": 12,
+    "original_triangles": 12
+  },
+  {
+    "name": "REF_Battery_Metal_Retention_Strip_ASSUMED",
+    "source": "REF_Battery_Metal_Retention_Strip_ASSUMED.stl",
+    "sha256": "7882884a1177653ecc7f285c8c3c71c41687fca7e2f8ccc2ef64e15315c229c5",
+    "bounds_mm": [
+      [
+        -7.0,
+        135.0,
+        67.0
+      ],
+      [
+        7.0,
+        137.0,
+        141.5
+      ]
+    ],
+    "triangles": 444,
+    "original_triangles": 444
+  },
+  {
+    "name": "REF_BMS_59x20_USER",
+    "source": "REF_BMS_59x20_USER.stl",
+    "sha256": "6739bfd572b99118370302e940497dec0d4a0c9e0c948d58ed19ac7af108f277",
+    "bounds_mm": [
+      [
+        41.0,
+        93.0,
+        76.0
+      ],
+      [
+        61.0,
+        94.6,
+        135.0
+      ]
+    ],
+    "triangles": 12,
+    "original_triangles": 12
+  },
+  {
+    "name": "REF_Buck_50x20_ASSUMED",
+    "source": "REF_Buck_50x20_ASSUMED.stl",
+    "sha256": "3c30ea1bb015fe63d281a4a97b3607610ad9925baca168c828489fc7f57a3b28",
+    "bounds_mm": [
+      [
+        -61.0,
+        93.0,
+        80.0
+      ],
+      [
+        -41.0,
+        94.6,
+        130.0
+      ]
+    ],
+    "triangles": 12,
+    "original_triangles": 12
+  },
+  {
+    "name": "REF_Camera_Lens_On_Board_ASSUMED",
+    "source": "REF_Camera_Lens_On_Board_ASSUMED.stl",
+    "sha256": "7a846b689d9816842b8c84d8673bff0f62832a412d701cb05a8e189c95cda20e",
+    "bounds_mm": [
+      [
+        -5.0,
+        110.0,
+        -148.0
+      ],
+      [
+        5.0,
+        120.0,
+        -138.0
+      ]
+    ],
+    "triangles": 224,
+    "original_triangles": 224
+  },
+  {
+    "name": "REF_Driver_PCB_105x74_USER",
+    "source": "REF_Driver_PCB_105x74_USER.stl",
+    "sha256": "6c7ca06dd30af1e2555f9b4944065bea42d06e93f014db991ba842be406071d2",
+    "bounds_mm": [
+      [
+        -57.0,
+        92.0,
+        -115.0
+      ],
+      [
+        17.0,
+        93.6,
+        -10.0
+      ]
+    ],
+    "triangles": 12,
+    "original_triangles": 12
+  },
+  {
+    "name": "REF_Front_Motor_Left",
+    "source": "REF_Front_Motor_Left.stl",
+    "sha256": "e758379490554257bb43315e9a05f2e8b1f60688c7d3c36793f6dc76e1e71b33",
+    "bounds_mm": [
+      [
+        -120.0,
+        23.532,
+        -118.492
+      ],
+      [
+        -45.0,
+        60.5,
+        -81.508
+      ]
+    ],
+    "triangles": 208,
+    "original_triangles": 208
+  },
+  {
+    "name": "REF_Front_Motor_Right",
+    "source": "REF_Front_Motor_Right.stl",
+    "sha256": "f821385c7fa4e8cc9506fc303af331f4fcd609e446ef7efd3eb0a86649e70639",
+    "bounds_mm": [
+      [
+        45.0,
+        23.532,
+        -118.492
+      ],
+      [
+        120.0,
+        60.5,
+        -81.508
+      ]
+    ],
+    "triangles": 208,
+    "original_triangles": 208
+  },
+  {
+    "name": "REF_Front_RKI1353_Bracket_Left_ASSUMED",
+    "source": "REF_Front_RKI1353_Bracket_Left_ASSUMED.stl",
+    "sha256": "ec29c74e84d07fa7a593bb3b4ab3325cc6c60dfe476e59ba3245fe1a917831a9",
+    "bounds_mm": [
+      [
+        -121.5,
+        20.0,
+        -120.0
+      ],
+      [
+        -80.0,
+        67.5,
+        -80.0
+      ]
+    ],
+    "triangles": 2412,
+    "original_triangles": 2412
+  },
+  {
+    "name": "REF_Front_RKI1353_Bracket_Right_ASSUMED",
+    "source": "REF_Front_RKI1353_Bracket_Right_ASSUMED.stl",
+    "sha256": "93349eaa7b5c04fb5be23d2441e7c3edb0bfd43b372591194f13f3bee4b32038",
+    "bounds_mm": [
+      [
+        80.0,
+        20.0,
+        -120.0
+      ],
+      [
+        121.5,
+        67.5,
+        -80.0
+      ]
+    ],
+    "triangles": 2412,
+    "original_triangles": 2412
+  },
+  {
+    "name": "REF_Front_Shaft_Allowance_Left",
+    "source": "REF_Front_Shaft_Allowance_Left.stl",
+    "sha256": "90b534e12c4165c5b1cd56dfbe24de901c268fbbf58dbd042408ad95ef79df9b",
+    "bounds_mm": [
+      [
+        -135.5,
+        32.005,
+        -102.999
+      ],
+      [
+        -120.0,
+        38.0,
+        -97.001
+      ]
+    ],
+    "triangles": 208,
+    "original_triangles": 208
+  },
+  {
+    "name": "REF_Front_Shaft_Allowance_Right",
+    "source": "REF_Front_Shaft_Allowance_Right.stl",
+    "sha256": "6468fc5d4824964cc1ec1940541187dda1ec6af1954120f8f577affd8cc98b43",
+    "bounds_mm": [
+      [
+        120.0,
+        32.005,
+        -102.999
+      ],
+      [
+        135.5,
+        38.0,
+        -97.001
+      ]
+    ],
+    "triangles": 208,
+    "original_triangles": 208
+  },
+  {
+    "name": "REF_Front_Wheel_Left",
+    "source": "REF_Front_Wheel_Left.stl",
+    "sha256": "85fb27b647029810ebd51c66e61ed91529313c09b09c1377846b17159ac8b6bb",
+    "bounds_mm": [
+      [
+        -143.5,
+        0.0,
+        -134.941
+      ],
+      [
+        -123.5,
+        70.0,
+        -65.059
+      ]
+    ],
+    "triangles": 428,
+    "original_triangles": 428
+  },
+  {
+    "name": "REF_Front_Wheel_Right",
+    "source": "REF_Front_Wheel_Right.stl",
+    "sha256": "01aad81c2f928074e3069f7e4963ee7bbd79f71b72c8f6778feeb286f6a420a9",
+    "bounds_mm": [
+      [
+        123.5,
+        0.0,
+        -134.941
+      ],
+      [
+        143.5,
+        70.0,
+        -65.059
+      ]
+    ],
+    "triangles": 428,
+    "original_triangles": 428
+  },
+  {
+    "name": "REF_Fuse_Holder_29x20x20_ASSUMED",
+    "source": "REF_Fuse_Holder_29x20x20_ASSUMED.stl",
+    "sha256": "bf665028fd32de039115498693e56ef2d8ba80e3e95b856c4639f8b47e1e0983",
+    "bounds_mm": [
+      [
+        -63.0,
+        93.0,
+        36.0
+      ],
+      [
+        -43.0,
+        113.0,
+        65.0
+      ]
+    ],
+    "triangles": 12,
+    "original_triangles": 12
+  },
+  {
+    "name": "REF_GPS_Breakout_45x40_ASSUMED",
+    "source": "REF_GPS_Breakout_45x40_ASSUMED.stl",
+    "sha256": "9b23dfc2e2ac91c6c78d9499f4a16128eb36f43b144c550cdf3d2980ea4b94de",
+    "bounds_mm": [
+      [
+        26.0,
+        93.0,
+        -49.0
+      ],
+      [
+        66.0,
+        94.6,
+        -4.0
+      ]
+    ],
+    "triangles": 12,
+    "original_triangles": 12
+  },
+  {
+    "name": "REF_GPS_Patch_30x30x8_ASSUMED",
+    "source": "REF_GPS_Patch_30x30x8_ASSUMED.stl",
+    "sha256": "ac8f8b042b68971bdb1ae71a6a9f8f625b6b6f960f4b628ba7608c8e621c598e",
+    "bounds_mm": [
+      [
+        -15.0,
+        151.0,
+        95.0
+      ],
+      [
+        15.0,
+        159.0,
+        125.0
+      ]
+    ],
+    "triangles": 12,
+    "original_triangles": 12
+  },
+  {
+    "name": "REF_IMU_20x20_ASSUMED",
+    "source": "REF_IMU_20x20_ASSUMED.stl",
+    "sha256": "f91709a210920b83345fb7d959aace8e63ccce44abdae8ecbc4affd963232b70",
+    "bounds_mm": [
+      [
+        40.0,
+        93.0,
+        -81.0
+      ],
+      [
+        60.0,
+        94.6,
+        -61.0
+      ]
+    ],
+    "triangles": 12,
+    "original_triangles": 12
+  },
+  {
+    "name": "REF_Mast_Steel_Backing_Left_56x12x2",
+    "source": "REF_Mast_Steel_Backing_Left_56x12x2.stl",
+    "sha256": "73005df0f1f5f62bf6f97d024c540df056bd8d3ce8b686670d8a613c9d7be6ad",
+    "bounds_mm": [
+      [
+        -26.0,
+        80.0,
+        7.0
+      ],
+      [
+        -14.0,
+        82.0,
+        63.0
+      ]
+    ],
+    "triangles": 444,
+    "original_triangles": 444
+  },
+  {
+    "name": "REF_Mast_Steel_Backing_Right_56x12x2",
+    "source": "REF_Mast_Steel_Backing_Right_56x12x2.stl",
+    "sha256": "8a7a404783a6d4a2d0edd3fe0178bd12173d4b92d7bb763bfe62ca53d4279f14",
+    "bounds_mm": [
+      [
+        14.0,
+        80.0,
+        7.0
+      ],
+      [
+        26.0,
+        82.0,
+        63.0
+      ]
+    ],
+    "triangles": 444,
+    "original_triangles": 444
+  },
+  {
+    "name": "REF_NodeMCU_50x25_ASSUMED",
+    "source": "REF_NodeMCU_50x25_ASSUMED.stl",
+    "sha256": "774015b6631a6454ecb47a4e5d99fe04158ed7304011133f2a24ed09984ccefc",
+    "bounds_mm": [
+      [
+        37.0,
+        93.0,
+        7.0
+      ],
+      [
+        62.0,
+        94.6,
+        57.0
+      ]
+    ],
+    "triangles": 12,
+    "original_triangles": 12
+  },
+  {
+    "name": "REF_Phone_158x75x12_ASSUMED",
+    "source": "REF_Phone_158x75x12_ASSUMED.stl",
+    "sha256": "2b07537631d330beaad00e3e33042003b10796e4b921212bc543f3bc174c50e8",
+    "bounds_mm": [
+      [
+        5.0,
+        325.5,
+        -44.0
+      ],
+      [
+        17.0,
+        400.5,
+        114.0
+      ]
+    ],
+    "triangles": 12,
+    "original_triangles": 12
+  },
+  {
+    "name": "REF_Pivot_M3_Bolt_Shank_50mm",
+    "source": "REF_Pivot_M3_Bolt_Shank_50mm.stl",
+    "sha256": "bebc91c585b518ff567abeb11d5e32e5feac6d72357d2b7c8a0b57758a22bea9",
+    "bounds_mm": [
+      [
+        -1.499,
+        40.503,
+        -129.0
+      ],
+      [
+        1.499,
+        43.5,
+        -79.0
+      ]
+    ],
+    "triangles": 208,
+    "original_triangles": 208
+  },
+  {
+    "name": "REF_Pivot_Metal_Sleeve_6OD_3p2ID_30L",
+    "source": "REF_Pivot_Metal_Sleeve_6OD_3p2ID_30L.stl",
+    "sha256": "c6901e71291f83af3c5d10f540bbe67b19717992a2ee11f62d078e6d8ba543b4",
+    "bounds_mm": [
+      [
+        -2.999,
+        39.005,
+        -115.0
+      ],
+      [
+        2.999,
+        45.0,
+        -85.0
+      ]
+    ],
+    "triangles": 424,
+    "original_triangles": 424
+  },
+  {
+    "name": "REF_Pivot_Metal_Spacer_Front",
+    "source": "REF_Pivot_Metal_Spacer_Front.stl",
+    "sha256": "e8b019dd83108de4ff341d43f86722690b813c2ebd8836e7a20bff487b78c698",
+    "bounds_mm": [
+      [
+        -4.998,
+        37.009,
+        -114.9
+      ],
+      [
+        4.998,
+        47.0,
+        -108.0
+      ]
+    ],
+    "triangles": 424,
+    "original_triangles": 424
+  },
+  {
+    "name": "REF_Pivot_Metal_Spacer_Rear",
+    "source": "REF_Pivot_Metal_Spacer_Rear.stl",
+    "sha256": "1b6fecb7d9cbdd936ae30089b81c62e7b1352d2407bef306ed4dc226501e9444",
+    "bounds_mm": [
+      [
+        -4.998,
+        37.009,
+        -92.0
+      ],
+      [
+        4.998,
+        47.0,
+        -85.1
+      ]
+    ],
+    "triangles": 424,
+    "original_triangles": 424
+  },
+  {
+    "name": "REF_Rear_Motor_Left",
+    "source": "REF_Rear_Motor_Left.stl",
+    "sha256": "7b83f5ef7cbf00554f0b647b5f894461dae9026c1c70dfb7b046bc97419217fc",
+    "bounds_mm": [
+      [
+        -120.0,
+        23.532,
+        81.508
+      ],
+      [
+        -45.0,
+        60.5,
+        118.492
+      ]
+    ],
+    "triangles": 208,
+    "original_triangles": 208
+  },
+  {
+    "name": "REF_Rear_Motor_Right",
+    "source": "REF_Rear_Motor_Right.stl",
+    "sha256": "536477e3299b5b1c0b02e799f52f18fbb4947529ae07edcd1f45791d58bdf408",
+    "bounds_mm": [
+      [
+        45.0,
+        23.532,
+        81.508
+      ],
+      [
+        120.0,
+        60.5,
+        118.492
+      ]
+    ],
+    "triangles": 208,
+    "original_triangles": 208
+  },
+  {
+    "name": "REF_Rear_RKI1353_Bracket_Left_ASSUMED",
+    "source": "REF_Rear_RKI1353_Bracket_Left_ASSUMED.stl",
+    "sha256": "775dae0195dbdb9cd835163bc62b78904da8bdfc5f65c8d805709cb95193c95e",
+    "bounds_mm": [
+      [
+        -121.5,
+        20.0,
+        80.0
+      ],
+      [
+        -80.0,
+        67.5,
+        120.0
+      ]
+    ],
+    "triangles": 2412,
+    "original_triangles": 2412
+  },
+  {
+    "name": "REF_Rear_RKI1353_Bracket_Right_ASSUMED",
+    "source": "REF_Rear_RKI1353_Bracket_Right_ASSUMED.stl",
+    "sha256": "5e2a5add32160a1b856429eb2027f6019d89ddc274b28184679e570ade816cc8",
+    "bounds_mm": [
+      [
+        80.0,
+        20.0,
+        80.0
+      ],
+      [
+        121.5,
+        67.5,
+        120.0
+      ]
+    ],
+    "triangles": 2412,
+    "original_triangles": 2412
+  },
+  {
+    "name": "REF_Rear_Shaft_Allowance_Left",
+    "source": "REF_Rear_Shaft_Allowance_Left.stl",
+    "sha256": "caf89aafa1700dc5df895ec11fb73df9dc7eecf5807622d2c87e75a65cbc86c4",
+    "bounds_mm": [
+      [
+        -135.5,
+        32.005,
+        97.001
+      ],
+      [
+        -120.0,
+        38.0,
+        102.999
+      ]
+    ],
+    "triangles": 208,
+    "original_triangles": 208
+  },
+  {
+    "name": "REF_Rear_Shaft_Allowance_Right",
+    "source": "REF_Rear_Shaft_Allowance_Right.stl",
+    "sha256": "01feebd60cd425d67533b041fd5fab419386cf237df021906e6fd35852517356",
+    "bounds_mm": [
+      [
+        120.0,
+        32.005,
+        97.001
+      ],
+      [
+        135.5,
+        38.0,
+        102.999
+      ]
+    ],
+    "triangles": 208,
+    "original_triangles": 208
+  },
+  {
+    "name": "REF_Rear_Wheel_Left",
+    "source": "REF_Rear_Wheel_Left.stl",
+    "sha256": "b970e811737465aaf7c9aaef2ee74d7e15e5bee4fce90a3d67b95b6aada02fcc",
+    "bounds_mm": [
+      [
+        -143.5,
+        0.0,
+        65.059
+      ],
+      [
+        -123.5,
+        70.0,
+        134.941
+      ]
+    ],
+    "triangles": 428,
+    "original_triangles": 428
+  },
+  {
+    "name": "REF_Rear_Wheel_Right",
+    "source": "REF_Rear_Wheel_Right.stl",
+    "sha256": "313237487066cb50b5430a08a6339d87f36849176907ed21541b94f5b9cdf1c5",
+    "bounds_mm": [
+      [
+        123.5,
+        0.0,
+        65.059
+      ],
+      [
+        143.5,
+        70.0,
+        134.941
+      ]
+    ],
+    "triangles": 428,
+    "original_triangles": 428
+  },
+  {
+    "name": "REF_Steel_Splice_Left",
+    "source": "REF_Steel_Splice_Left.stl",
+    "sha256": "30161ce0826600556775cd0741d7f5b1781245316a2d9050f8a6b4d3bfbcb1fd",
+    "bounds_mm": [
+      [
+        -65.0,
+        79.0,
+        25.0
+      ],
+      [
+        -49.0,
+        82.0,
+        105.0
+      ]
+    ],
+    "triangles": 876,
+    "original_triangles": 876
+  },
+  {
+    "name": "REF_Steel_Splice_Right",
+    "source": "REF_Steel_Splice_Right.stl",
+    "sha256": "b249c1f51ea54da7ca10bca67135bae706fc685e0ed6ae29f4c647095339b0f3",
+    "bounds_mm": [
+      [
+        49.0,
+        79.0,
+        25.0
+      ],
+      [
+        65.0,
+        82.0,
+        105.0
+      ]
+    ],
+    "triangles": 876,
+    "original_triangles": 876
+  },
+  {
+    "name": "REF_Ultrasonic_Left_ASSUMED",
+    "source": "REF_Ultrasonic_Left_ASSUMED.stl",
+    "sha256": "402f0ec1ba4026984f7b762ccae157725b46f5420fa907ced076d9da14fd32ed",
+    "bounds_mm": [
+      [
+        -90.6,
+        96.0,
+        -92.5
+      ],
+      [
+        -74.0,
+        125.0,
+        -47.5
+      ]
+    ],
+    "triangles": 472,
+    "original_triangles": 472
+  },
+  {
+    "name": "REF_Ultrasonic_Right_ASSUMED",
+    "source": "REF_Ultrasonic_Right_ASSUMED.stl",
+    "sha256": "e2df342ea66c44dbff02626790df792ff33023e76af99bff6b58fe2a37a5dcc6",
+    "bounds_mm": [
+      [
+        74.0,
+        96.0,
+        -92.5
+      ],
+      [
+        90.6,
+        125.0,
+        -47.5
+      ]
+    ],
+    "triangles": 472,
+    "original_triangles": 472
+  },
+  {
+    "name": "REF_Waveshare_PCB_37x37_UPRIGHT_ASSUMED",
+    "source": "REF_Waveshare_PCB_37x37_UPRIGHT_ASSUMED.stl",
+    "sha256": "4b2450e6c277693fb917ac9aa7f054eb36a5a77bce3127f368f82b2096233643",
+    "bounds_mm": [
+      [
+        -18.5,
+        96.5,
+        -138.0
+      ],
+      [
+        18.5,
+        133.5,
+        -136.4
+      ]
+    ],
+    "triangles": 12,
+    "original_triangles": 12
+  }
+]

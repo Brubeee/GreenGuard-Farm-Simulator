@@ -1,0 +1,189 @@
+details summary {
+  cursor: pointer;
+  color: var(--lime);
+  padding: 10px 0;
+}
+.photoReview.closeup:not(.counting) button {
+  display: none;
+}
+.photoReview.closeup:not(.counting) img {
+  cursor: default;
+}
+#lastScan,
+#plotLog {
+  display: none;
+}
+.healthy {
+  --signal: var(--lime);
+}
+.symptom {
+  --signal: #ffc17d;
+}
+.unknown {
+  --signal: #cdcfd5;
+}
+body[data-view='follow']:not(.side) #lastScan:not([hidden]) {
+  display: flex;
+  position: absolute;
+  bottom: 102px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 9px 14px;
+  gap: 13px;
+  text-align: left;
+  line-height: 1.5;
+  font-size: 14px;
+  max-width: min(410px, 50vw);
+  box-shadow: 0 7px 24px #151b1640;
+}
+#lastScan small,
+#plotLog small,
+.plotDetail small {
+  display: block;
+  font: 11px Plex;
+  letter-spacing: 0.04em;
+  color: #b9c8bf;
+  margin: 0 0 4px;
+}
+#scanThumb,
+#plotList img {
+  object-fit: cover;
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+}
+#scanText,
+#plotList button {
+  color: var(--signal);
+}
+#lastScan:hover,
+#plotList button:hover {
+  background: #1c3027;
+}
+body.hasResult #alert {
+  bottom: 195px;
+}
+body[data-view='farm']:not(.side) #plotLog:not([hidden]) {
+  position: absolute;
+  left: var(--gap);
+  top: calc(var(--gap) + 125px);
+  width: 270px;
+  padding: 17px;
+  display: block;
+  max-height: calc(100vh - 320px);
+  overflow: auto;
+  scrollbar-width: thin;
+}
+#plotRow {
+  margin-top: 7px;
+}
+#plotList {
+  font-size: 13px;
+  line-height: 1.5;
+  margin-top: 14px;
+}
+#plotList button {
+  width: 100%;
+  text-align: left;
+  font-weight: 550;
+  font-size: 12px;
+  padding: 9px 0;
+  border-top: 1px solid #ffffff22;
+  border-radius: 0;
+  line-height: 1.4;
+}
+#plotList img {
+  width: 41px;
+  height: 41px;
+}
+#plotLog p {
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--muted);
+  margin-bottom: 0;
+}
+#laneLayer .pin.snapshot {
+  width: 14px;
+  height: 14px;
+  font-size: 8px;
+}
+#laneLayer .pin.finding {
+  height: 17px;
+  width: 17px;
+  background: var(--signal);
+  border: 2px solid #17231a;
+  box-shadow: 0 0 0 1px var(--signal);
+}
+#laneLayer .pin.finding span {
+  position: absolute;
+  left: 29px;
+  top: 50%;
+  transform: translateY(-50%);
+  white-space: pre;
+  padding: 7px 10px;
+  border-radius: 7px;
+  background: #0b1815ed;
+  color: var(--signal);
+  font: 12px Plex;
+  box-shadow: 0 2px 8px #0004;
+}
+#laneLayer .pin.finding span:before {
+  position: absolute;
+  top: 50%;
+  left: -17px;
+  width: 17px;
+  height: 1px;
+  background: var(--signal);
+  content: '';
+}
+#laneLayer .pin.finding:hover {
+  z-index: 2;
+}
+.plotDetail {
+  display: block;
+  padding: 12px;
+  background: #efffd909;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  line-height: 1.6;
+}
+.plotDetail strong {
+  display: block;
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+@media (max-width: 1050px) {
+  #plotLog {
+    max-width: 213px;
+  }
+  #laneLayer .pin.finding span {
+    font-size: 10px;
+  }
+}
+@media (max-width: 850px) {
+  body[data-view='farm']:not(.side) #plotLog:not([hidden]) {
+    display: none;
+  }
+  #laneLayer .pin.finding span {
+    left: 21px;
+  }
+  body[data-view='follow']:not(.side) #lastScan:not([hidden]) {
+    max-width: 85vw;
+    bottom: 80px;
+    font-size: 12px;
+  }
+}
+@media (max-width: 620px) {
+  #laneLayer .pin.finding span {
+    white-space: normal;
+    width: 113px;
+    padding: 3px;
+  }
+  #scanThumb {
+    width: 32px;
+    height: 32px;
+  }
+  #lastScan small {
+    font-size: 9px;
+  }
+}

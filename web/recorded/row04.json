@@ -1,0 +1,192 @@
+[
+  {
+    "site": {
+      "id": "4-1",
+      "row": 3,
+      "x": -0.012838223577942698,
+      "z": -0.8067381835039705,
+      "slot": 4,
+      "lat": 22.350007247019256,
+      "lon": 72.57999987530863,
+      "condition": "Common rust",
+      "photo": "05"
+    },
+    "label": "Common rust",
+    "confidence": 0.06337009103002568,
+    "modelScore": 0.9198403358459473,
+    "z": -0.7465586516770931,
+    "fov": 26,
+    "t": 10080,
+    "error": null
+  },
+  {
+    "site": null,
+    "label": "Crop mismatch",
+    "confidence": null,
+    "modelScore": null,
+    "z": -1.8743349574473822,
+    "fov": 52,
+    "t": 22680,
+    "error": "No Maize details shown: the model's strongest result does not match the plant selected for this field. Check the field crop and photo, then try again."
+  },
+  {
+    "site": {
+      "id": "4-2",
+      "row": 3,
+      "x": -0.001283259445335716,
+      "z": -2.806168867809698,
+      "slot": 14,
+      "lat": 22.35002520812853,
+      "lon": 72.57999998753633,
+      "condition": "Northern leaf blight",
+      "photo": "12"
+    },
+    "label": "Northern leaf blight",
+    "confidence": 0.0681872925863097,
+    "modelScore": 0.9961485862731934,
+    "z": -2.7430141221085043,
+    "fov": 26,
+    "t": 32400,
+    "error": null
+  },
+  {
+    "site": null,
+    "label": "Crop mismatch",
+    "confidence": null,
+    "modelScore": null,
+    "z": -3.868887516022578,
+    "fov": 52,
+    "t": 45000,
+    "error": "No Maize details shown: the model's strongest result does not match the plant selected for this field. Check the field crop and photo, then try again."
+  },
+  {
+    "site": {
+      "id": "4-3",
+      "row": 3,
+      "x": -0.010186487661208957,
+      "z": -4.792584736308083,
+      "slot": 24,
+      "lat": 22.35004305232426,
+      "lon": 72.57999990106364,
+      "condition": "Cercospora / gray leaf spot",
+      "photo": "23"
+    },
+    "label": "Cercospora / gray leaf spot",
+    "confidence": 0.06605207630895736,
+    "modelScore": 0.9629588723182678,
+    "z": -4.749370644548751,
+    "fov": 26,
+    "t": 54840,
+    "error": null
+  },
+  {
+    "site": null,
+    "label": "Crop mismatch",
+    "confidence": null,
+    "modelScore": null,
+    "z": -5.8554846832867895,
+    "fov": 52,
+    "t": 67200,
+    "error": "No Maize details shown: the model's strongest result does not match the plant selected for this field. Check the field crop and photo, then try again."
+  },
+  {
+    "site": {
+      "id": "4-4",
+      "row": 3,
+      "x": -0.004735377707984299,
+      "z": -6.790219828305766,
+      "slot": 34,
+      "lat": 22.350060997303526,
+      "lon": 72.57999995400759,
+      "condition": "Healthy",
+      "photo": "32"
+    },
+    "label": "Healthy",
+    "confidence": 0.06843847343013106,
+    "modelScore": 0.9999910593032837,
+    "z": -6.776679339462841,
+    "fov": 26,
+    "t": 77760,
+    "error": null
+  },
+  {
+    "site": null,
+    "label": "Crop mismatch",
+    "confidence": null,
+    "modelScore": null,
+    "z": -7.825457612561954,
+    "fov": 52,
+    "t": 89520,
+    "error": "No Maize details shown: the model's strongest result does not match the plant selected for this field. Check the field crop and photo, then try again."
+  },
+  {
+    "site": {
+      "id": "4-5",
+      "row": 3,
+      "x": -0.002701383443083614,
+      "z": -8.796732011234388,
+      "slot": 44,
+      "lat": 22.35007902202669,
+      "lon": 72.57999997376278,
+      "condition": "Common rust",
+      "photo": "02"
+    },
+    "label": "Common rust",
+    "confidence": 0.06817925947539732,
+    "modelScore": 0.9960254430770874,
+    "z": -8.76246305145878,
+    "fov": 26,
+    "t": 99960,
+    "error": null
+  },
+  {
+    "site": null,
+    "label": "Crop mismatch",
+    "confidence": null,
+    "modelScore": null,
+    "z": -9.815503790794482,
+    "fov": 52,
+    "t": 111720,
+    "error": "No Maize details shown: the model's strongest result does not match the plant selected for this field. Check the field crop and photo, then try again."
+  },
+  {
+    "site": {
+      "id": "4-6",
+      "row": 3,
+      "x": -0.0013149430989287793,
+      "z": -10.79282798065059,
+      "slot": 54,
+      "lat": 22.35009695317985,
+      "lon": 72.5799999872286,
+      "condition": "Cercospora / gray leaf spot",
+      "photo": "25"
+    },
+    "label": "Northern leaf blight",
+    "confidence": 0.0661227876697191,
+    "modelScore": 0.9640744924545288,
+    "z": -10.762038421276442,
+    "fov": 26,
+    "t": 122280,
+    "error": null
+  },
+  {
+    "site": null,
+    "label": "Crop mismatch",
+    "confidence": null,
+    "modelScore": null,
+    "z": -11.799669592646838,
+    "fov": 52,
+    "t": 133920,
+    "error": "No Maize details shown: the model's strongest result does not match the plant selected for this field. Check the field crop and photo, then try again."
+  },
+  {
+    "site": null,
+    "label": "Crop mismatch",
+    "confidence": null,
+    "modelScore": null,
+    "z": -12.679374425061363,
+    "fov": 52,
+    "t": 160320,
+    "error": "No Maize details shown: the model's strongest result does not match the plant selected for this field. Check the field crop and photo, then try again."
+  }
+]

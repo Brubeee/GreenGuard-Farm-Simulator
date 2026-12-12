@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>GreenGuard · Field simulator</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="survey.css" />
+    <link rel="stylesheet" href="plots.css" />
+    <script type="importmap">
+      { "imports": { "three": "./vendor/three.module.js", "three/addons/": "./vendor/" } }
+    </script>
+    <script src="vendor/lucide.min.js"></script>
+  </head>
+  <body data-view="follow">
+    <canvas id="stage"></canvas>
+    <header>
+      <div class="brand">
+        <span><i data-lucide="sprout"></i></span>GreenGuard <small>SIM</small>
+      </div>
+      <nav id="views">
+        <button data-view="farm"><i data-lucide="map"></i>Farm</button>
+        <button data-view="follow" class="selected"><i data-lucide="orbit"></i>Follow</button>
+        <button data-view="sensors"><i data-lucide="scan-line"></i>Sensors</button>
+        <button data-view="code"><i data-lucide="code-xml"></i>Code</button>
+      </nav>
+      <div class="end">
+        <button id="fieldLog" title="Field data and CSV export">
+          <i data-lucide="chart-no-axes-combined"></i>Field log</button
+        ><button id="gallery"><i data-lucide="images"></i>Photos <b id="count">0</b></button
+        ><button id="tune" title="Field settings"><i data-lucide="sliders-horizontal"></i></button
+        ><button id="help" title="Controls"><i data-lucide="circle-help"></i></button>
+      </div>
+    </header>
+    <main>
+      <section class="panel mission">
+        <div class="row">
+          <button id="choose" title="Select a lane">
+            <i data-lucide="rows-3"></i><strong id="rowName">Row 04</strong
+            ><i data-lucide="chevron-down"></i></button
+          ><button id="status">Ready</button>
+        </div>
+        <div class="bar"><div id="progress"></div></div>
+        <div class="row mono"><span id="meters">0.00 / 12 m</span><span id="clock">00:00</span></div>
+      </section>
+      <section class="panel" id="telemetry">
+        <div class="row">
+          <strong><i data-lucide="wheat"></i>Maize scouting</strong><small>SIM</small>
+        </div>
+        <div class="dataLine"><span>Stems passed · right</span><b id="stand"></b></div>
+        <div class="dataLine"><span>Plant gaps · right</span><b id="gaps"></b></div>
+        <div class="dataLine"><span>Maize height</span><b id="height"></b></div>
+        <div class="dataLine"><span>Photos this run</span><b id="photosLive"></b></div>
+        <div class="dataLine"><span>Next photo</span><b id="nextShot"></b></div>
+        <div class="row teleTitle">
+          <strong><i data-lucide="activity"></i>Rover</strong><small id="linkState"></small>
+        </div>
+        <div class="dataLine"><span>Ground speed</span><b id="speedLive"></b></div>
+        <div class="dataLine"><span>Row offset</span><b id="center"></b></div>
+        <div class="dataLine"><span>Steering</span><b id="steer"></b></div>
+        <div class="dataLine"><span>PWM · L / R</span><b id="motors"></b></div>
+        <div class="range">
+          <div>Left sonar<b id="rangeL"></b></div>
+          <div>Right sonar<b id="rangeR"></b></div>
+        </div>
+        <div class="teleTitle"><small>SIMULATED GPS</small><b id="coords"></b></div>
+        <button class="selected" id="openLog">Explore field data <i data-lucide="arrow-up-right"></i></button>
+      </section>
+      <canvas id="route" hidden style="position: fixed; inset: 0; pointer-events: none"></canvas>
+      <button class="panel" id="lastScan" hidden>
+        <img id="scanThumb" alt="" hidden /><span><small id="scanTitle"></small><b id="scanText"></b></span
+        ><i data-lucide="chevron-right"></i>
+      </button>
+      <div id="laneLayer"></div>
+      <aside class="panel" id="plotLog" hidden>
+        <strong>Phone findings</strong><small id="plotRow"></small>
+        <div id="plotList"></div>
+        <p>Latest scan per plot · Simulated locations<br />Open a reading to check the planted condition.</p>
+      </aside>
+      <div id="mapHint" class="panel">Select a lane to place GreenGuard</div>
+      <div id="feeds">
+        <section class="panel camera" id="frontFeed">
+          <div class="row">
+            <span><i data-lucide="video"></i>Waveshare</span
+            ><button id="mask" title="Toggle sampled green pixels">RGB</button>
+          </div>
+          <canvas id="front" width="320" height="240"></canvas>
+          <div class="zones"><b id="zLeft"></b><b id="zCenter"></b><b id="zRight"></b></div>
+          <div class="plotlabels">
+            <span>Path <b id="confidence"></b></span><span>Green <b id="greenLive"></b></span>
+          </div>
+          <canvas
+            id="chart"
+            width="480"
+            height="74"
+            title="Path confidence and green fraction over 10 simulated seconds"
+          ></canvas>
+        </section>
+        <section class="panel camera" id="phoneFeed">
+          <div class="row">
+            <span><i data-lucide="smartphone"></i>Side phone</span><small>MAIZE</small>
+          </div>
+          <canvas id="phone" width="640" height="360"></canvas>
+          <div class="row">
+            <span title="Green pixel share of the side camera frame">Green pixels <b id="canopy"></b></span
+            ><b id="sideMarks"></b>
+          </div>
+          <div class="row"><span>Last prediction</span><b id="lastLabel"></b></div>
+        </section>
+      </div>
+      <div class="panel" id="hint">
+        <i data-lucide="mouse"></i>Drag to orbit · Scroll to zoom · Click a part to inspect
+      </div>
+      <section class="panel" id="viewTools">
+        <button id="recenter" title="Reset camera"><i data-lucide="focus"></i></button
+        ><button id="zoomIn" title="Zoom in"><i data-lucide="plus"></i></button
+        ><button id="zoomOut" title="Zoom out"><i data-lucide="minus"></i></button>
+      </section>
+      <section class="panel" id="inspector" hidden></section>
+      <button id="alert" hidden></button>
+      <div id="notice" hidden></div>
+    </main>
+    <div class="dock panel">
+      <button id="start" class="primary" disabled><i data-lucide="play"></i>Start row</button>
+      <button id="stop" title="Stop motors"><i data-lucide="square"></i>Stop</button>
+      <span class="divider"></span>
+      <button id="pause" title="Pause simulation"><i data-lucide="pause"></i></button>
+      <button id="step" title="Step one sensor frame"><i data-lucide="step-forward"></i></button>
+      <select id="speed" aria-label="Simulation speed">
+        <option value="1">1×</option>
+        <option value="2">2×</option>
+        <option value="5">5×</option>
+        <option value="10">10×</option>
+      </select>
+      <button id="restart" title="Reset virtual boards and return to lane entrance">
+        <i data-lucide="rotate-ccw"></i>
+      </button>
+      <span class="divider"></span>
+      <button id="capture"><i data-lucide="camera"></i>Capture</button>
+    </div>
+    <div id="loading"><i data-lucide="sprout"></i><span>Loading GreenGuard…</span></div>
+    <script type="module" src="app.mjs"></script>
+  </body>
+</html>

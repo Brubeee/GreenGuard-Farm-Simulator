@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GreenGuard · Recorded survey</title>
+<style>
+@font-face{font-family:Inter;src:url(../vendor/Inter.woff2)}
+body{background:#0c1612;color:#f3f7ed;font:16px/1.55 Inter, sans-serif;max-width:1120px;margin:auto;padding:36px 5%}
+small,a{color:#c0ee8e}h1{font-size:clamp(30px,5vw,54px);letter-spacing:-.05em;margin:.5em 0 .1em}p{color:#c3cfc7;max-width:850px}
+img{width:100%;display:block;border-radius:14px}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,350px),1fr));gap:18px;margin:24px 0}
+article{background:#172821;border-radius:16px;overflow:hidden}
+article div{padding:22px}article p{margin:0;font-size:14px}h3{margin:6px 0}small{font:12px monospace}
+</style>
+<small>GREENGUARD &nbsp; / &nbsp; RECORDED SIMULATION</small><h1>Row 04 · Phone survey</h1>
+<p>These are saved frames from one autonomous run with the verified ONNX model. The camera scanned six plants. Five top labels matched the planted condition. At 10.79 m it called gray leaf spot northern leaf blight. The phone rejected all seven wider shots as crop mismatches.</p>
+<p><a href="../">Launch simulator</a> &nbsp; · &nbsp; <a href="row04.json">Full run data</a> &nbsp; · &nbsp; <a href="comparison.jpg">Inspect disagreement</a></p>
+<a href="map.jpg"><img src="map.jpg" alt="Six geotagged model results on the simulated farm"></a>
+<h2>What the phone saw</h2><p>Each heading shows the model's top maize class and output score. The original app applies softmax again, producing a smaller confidence value. Neither score establishes field accuracy. Select a frame to see its original pixels.</p>
+<section><article><a href="plot-1.jpg"><img src="plot-1.jpg" alt="Phone frame at plot 4-1"></a>
+ <div><small>ROW 04 &nbsp; / &nbsp; 0.81 m &nbsp; / &nbsp; 22.3500072° N, 72.5799999° E</small>
+ <h3>Common rust · 92.0%</h3>
+ <p>Planted &nbsp; Common rust</p><p>Phone app confidence &nbsp; 6.3%</p></div></article><article><a href="plot-2.jpg"><img src="plot-2.jpg" alt="Phone frame at plot 4-2"></a>
+ <div><small>ROW 04 &nbsp; / &nbsp; 2.81 m &nbsp; / &nbsp; 22.3500252° N, 72.5800000° E</small>
+ <h3>Northern leaf blight · 99.6%</h3>
+ <p>Planted &nbsp; Northern leaf blight</p><p>Phone app confidence &nbsp; 6.8%</p></div></article><article><a href="plot-3.jpg"><img src="plot-3.jpg" alt="Phone frame at plot 4-3"></a>
+ <div><small>ROW 04 &nbsp; / &nbsp; 4.79 m &nbsp; / &nbsp; 22.3500431° N, 72.5799999° E</small>
+ <h3>Cercospora / gray leaf spot · 96.3%</h3>
+ <p>Planted &nbsp; Cercospora / gray leaf spot</p><p>Phone app confidence &nbsp; 6.6%</p></div></article><article><a href="plot-4.jpg"><img src="plot-4.jpg" alt="Phone frame at plot 4-4"></a>
+ <div><small>ROW 04 &nbsp; / &nbsp; 6.79 m &nbsp; / &nbsp; 22.3500610° N, 72.5800000° E</small>
+ <h3>Healthy · 100.0%</h3>
+ <p>Planted &nbsp; Healthy</p><p>Phone app confidence &nbsp; 6.8%</p></div></article><article><a href="plot-5.jpg"><img src="plot-5.jpg" alt="Phone frame at plot 4-5"></a>
+ <div><small>ROW 04 &nbsp; / &nbsp; 8.80 m &nbsp; / &nbsp; 22.3500790° N, 72.5800000° E</small>
+ <h3>Common rust · 99.6%</h3>
+ <p>Planted &nbsp; Common rust</p><p>Phone app confidence &nbsp; 6.8%</p></div></article><article><a href="plot-6.jpg"><img src="plot-6.jpg" alt="Phone frame at plot 4-6"></a>
+ <div><small>ROW 04 &nbsp; / &nbsp; 10.79 m &nbsp; / &nbsp; 22.3500970° N, 72.5800000° E</small>
+ <h3>Northern leaf blight · 96.4%</h3>
+ <p>Planted &nbsp; Cercospora / gray leaf spot</p><p>Phone app confidence &nbsp; 6.6%</p></div></article></section><p>Simulated GPS. The rover signaled completion after a short reversal, still 11.82 m into the lane. No live inference runs on this page.</p>
+<p>Leaf textures from <a href="https://github.com/ai-agriculture-circuits-and-systems/Plant_Village_Corn">Plant Village Corn</a>, AI Agriculture Circuits and Systems, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Rendered on simulated maize leaves.</p></html>

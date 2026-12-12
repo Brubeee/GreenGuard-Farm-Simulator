@@ -1,0 +1,334 @@
+#telemetry {
+  display: none;
+  left: var(--gap);
+  top: calc(var(--gap) + 124px);
+  padding: 16px 17px;
+  width: 270px;
+  max-height: calc(100vh - 310px - var(--gap));
+  overflow: auto;
+  scrollbar-width: thin;
+}
+body[data-view='follow']:not(.side) #telemetry,
+body[data-view='follow'] #phoneFeed {
+  display: block;
+}
+#telemetry strong {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 14px;
+  letter-spacing: -0.25px;
+}
+#telemetry svg {
+  color: var(--lime);
+}
+#telemetry .row {
+  margin-bottom: 12px;
+}
+.dataLine {
+  font-size: 12px;
+  color: #c6d0c9;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  line-height: 25px;
+}
+.dataLine b,
+#coords {
+  color: #fff;
+}
+.teleTitle {
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+  margin-top: 12px;
+}
+.range {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+  margin-top: 8px;
+}
+.range div {
+  font-size: 11px;
+  color: #c6d0c9;
+  padding: 9px 11px;
+  background: #e2ffec0d;
+  border-radius: 8px;
+}
+.range b,
+#coords {
+  display: block;
+  margin-top: 4px;
+}
+.range b {
+  font-size: 15px;
+  color: white;
+}
+#openLog {
+  width: 100%;
+  font-size: 12px;
+  margin-top: 13px;
+}
+#openLog svg {
+  width: 16px;
+}
+body[data-view='follow'] #feeds {
+  top: calc(var(--gap) + 58px);
+  bottom: auto;
+  max-height: calc(100vh - 235px - var(--gap));
+  overflow: auto;
+  scrollbar-width: thin;
+  width: clamp(216px, min(21vw, 32vh), 320px);
+}
+#hint {
+  display: none;
+}
+.camera .row {
+  padding: 10px 13px;
+}
+#phoneFeed .row:last-child {
+  padding-top: 0;
+}
+#lastLabel {
+  font-size: 11px;
+  text-align: right;
+}
+.zones {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3px;
+  padding: 8px 10px 4px;
+}
+.zones b {
+  padding: 4px 0;
+  display: block;
+  text-align: center;
+  font-size: 11px;
+  background: linear-gradient(to right, #91cb674d var(--fill), #ffffff0a var(--fill));
+  border-radius: 3px;
+}
+.zones b:before {
+  color: #bbc9ba;
+  margin-right: 4px;
+}
+#zLeft:before {
+  content: 'L';
+}
+#zCenter:before {
+  content: 'C';
+}
+#zRight:before {
+  content: 'R';
+}
+.plotlabels {
+  display: flex;
+  justify-content: space-between;
+  gap: 4px;
+  font-size: 11px;
+  padding: 6px 12px;
+  color: #c0ee8e;
+}
+.plotlabels span + span {
+  color: #59cfdf;
+}
+.plotlabels b {
+  font-size: 11px;
+}
+#chart {
+  width: calc(100% - 24px);
+  margin: 0 12px 11px;
+  background: linear-gradient(#ffffff0a, #0001);
+}
+.classes {
+  margin-top: 7px;
+}
+.classes meter {
+  width: 37%;
+  accent-color: var(--lime);
+  margin-left: auto;
+  margin-right: 12px;
+}
+.classes b {
+  color: var(--lime);
+}
+#fieldTable table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+  text-align: left;
+}
+#fieldTable td,
+#fieldTable th {
+  padding: 9px 3px;
+  border-bottom: 1px solid var(--line);
+}
+#fieldTable th {
+  color: var(--muted);
+  font-weight: 500;
+}
+.plantStrip {
+  display: flex;
+  gap: 2px;
+  height: 32px;
+  margin-top: 10px;
+}
+.plantStrip i {
+  flex: 1;
+  border-radius: 2px;
+  background: #65736f;
+}
+.plantStrip .seen {
+  background: var(--lime);
+}
+.plantStrip .missing {
+  background: #eeae60;
+}
+.photoReview {
+  position: relative;
+  cursor: crosshair;
+}
+.photoReview button {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  padding: 0;
+  width: 21px;
+  height: 21px;
+  background: #183720dd;
+  border: 1.5px solid #dcffa9;
+  color: #e6ffab;
+  font: 11px Plex;
+  border-radius: 50%;
+}
+.photoReview button:hover {
+  background: #a64828;
+}
+.review {
+  margin-top: 8px;
+}
+#observation {
+  width: 100%;
+  font-size: 13px;
+  color: white;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #ffffff0a;
+  padding: 10px;
+  margin: 10px 0;
+}
+body[data-view='sensors'] #feeds {
+  width: min(31vw, calc((100vh - 375px) * 0.7));
+}
+@media (max-height: 850px) {
+  #telemetry {
+    padding: 12px 15px;
+  }
+  #telemetry .row {
+    margin-bottom: 6px;
+  }
+  .dataLine {
+    line-height: 21px;
+  }
+  .teleTitle {
+    padding-top: 9px;
+    margin-top: 8px;
+  }
+  .range div {
+    padding: 6px 10px;
+  }
+  #openLog {
+    margin-top: 8px;
+    padding: 6px;
+  }
+  #chart {
+    height: 30px;
+  }
+  .camera .row {
+    padding: 7px 10px;
+  }
+  body[data-view='follow'] #feeds {
+    gap: 8px;
+    width: min(23vw, 30vh);
+    max-height: calc(100vh - 210px);
+  }
+}
+@media (max-width: 1120px) {
+  #telemetry,
+  .mission {
+    width: 238px;
+  }
+  #fieldLog {
+    font-size: 0;
+    gap: 0;
+  }
+  #coords {
+    font-size: 11px;
+  }
+  #telemetry {
+    padding: 11px;
+  }
+}
+@media (max-width: 960px) {
+  #telemetry {
+    width: 202px;
+  }
+  .dataLine {
+    font-size: 11px;
+  }
+  .dataLine b,
+  #coords {
+    font-size: 10px;
+  }
+  #telemetry small {
+    font-size: 9px;
+  }
+  .end button {
+    font-size: 0;
+    gap: 0;
+  }
+  .range b {
+    font-size: 12px;
+  }
+}
+@media (max-width: 810px) {
+  #telemetry {
+    display: none !important;
+  }
+  body[data-view='follow'] #feeds {
+    width: 188px;
+  }
+  .end button {
+    padding: 5px;
+  }
+  #viewTools {
+    display: none;
+  }
+  body[data-view='follow'] #feeds {
+    top: var(--gap);
+  }
+}
+@media (max-width: 620px) {
+  body[data-view='follow'] #feeds {
+    top: auto;
+    bottom: 80px;
+    width: 155px;
+  }
+  body[data-view='follow'] #phoneFeed {
+    display: none;
+  }
+  body[data-view='sensors'] #feeds {
+    width: calc(100vw - 16px);
+  }
+  #chart,
+  .zones {
+    display: none;
+  }
+  .plotlabels {
+    flex-wrap: wrap;
+  }
+  #fieldTable {
+    overflow: auto;
+  }
+  #fieldTable table {
+    min-width: 365px;
+  }
+}
